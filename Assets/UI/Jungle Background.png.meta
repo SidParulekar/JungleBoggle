@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Jungle Background_0: 6840074959880233309
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
